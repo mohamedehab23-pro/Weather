@@ -1,0 +1,243 @@
+*{
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+:root{
+    --main-bg-color:#1E202B;
+    --main-color:#fff;
+    --second-color:#009ad8;
+}
+
+a{
+    color: inherit;
+    text-decoration: none;
+}
+
+@font-face {
+    font-family: roboto;
+    src: url(../fonts/Roboto-VariableFont_wdth\,wght.ttf);
+}
+.navbar .fa-bars{
+    color: white;
+    transition: all 0.5s;
+}
+.navbar-toggler{
+    transition: all 0.5s;
+     padding: 20px 20px;
+border: 3px solid var(--main-bg-color);
+border-radius: 50%;
+
+}
+.navbar-toggler:hover{
+  border: 3px solid var(--second-color);
+
+
+}
+.navbar-toggler:hover .fa-bars{
+color: var(--second-color);
+
+
+}
+.navbar-toggler:focus{
+    box-shadow: none;
+}
+
+
+.main{
+    background-color: var(--main-bg-color);
+}
+
+.navbar a{
+    color: var(--main-color);
+}
+.navbar-brand{
+    font-family: roboto;
+    font-weight: 700;
+    font-size: 16px;
+}
+.navbar-brand:hover{
+    color: var(--main-color);
+}
+.navbar .container p{
+    color: rgba(191, 193, 200 );
+    font-family: roboto;
+    font-weight: 300;
+    font-size: 10px;
+
+}
+.navbar-nav .nav-link.active{
+    color: var(--second-color);
+border: 2px solid var(--second-color);
+/* padding-inline: 18px; */
+padding-block: 3px;
+border-radius: 50px;
+
+}
+.navbar-nav .nav-link{
+    color: var(--main-color);
+ /* padding: 3px 20px; */
+border: 2px solid var(--main-bg-color);
+border-radius: 50px;
+ font-family: roboto;
+ font-weight: 400;
+ font-size: 14px;
+
+}
+.navbar-nav{
+    gap: 8px;
+    margin-right: 60px;
+}
+.navbar-nav .nav-link:hover{
+    
+border-radius: 50px;
+border: 2px solid var(--second-color);
+color: var(--second-color);
+}
+
+.main-img{
+    background-image: url(../images/imgi_7_banner.png);
+
+    background-repeat: no-repeat;
+    
+}
+.form-control::placeholder{
+    color: grey;
+}
+.main-img .form-control ,.main-img .btn {
+    background-color: var(--main-bg-color);
+    border-color:var(--main-bg-color) ;
+    color: white;
+font-family: roboto;
+font-weight: 400;
+font-size: 14px;
+}
+.day{
+    color: rgb(191, 193, 200);
+}
+.h2-main{
+   font-family: roboto;
+font-weight: 700;
+font-size: 90px; 
+}
+.place{
+   font-family: roboto;
+font-weight: 400;
+font-size: 18px; 
+color: rgb(191, 193, 200);
+}
+#myBtn{
+    right: 15px;
+    top: 4px;
+    padding: 12px 35px;
+    background-color: #009AD8;
+    color: white;
+}
+
+.form-control:focus{
+    border:1px solid var(--main-bg-color);
+    box-shadow: none;
+    background-color: var(--main-bg-color);
+}
+.row-paragraph{
+    background-color: #2D303D;
+    color: white;
+
+}
+.small-deg{
+   font-family: roboto;
+font-weight: 300;
+font-size: 16px;   
+color: rgb(191, 193, 200);
+}
+.secondDay-deg{
+       font-family: roboto;
+font-weight: 700;
+font-size: 24px; 
+}
+.num{
+    font-family: roboto;
+font-weight: 300;
+font-size: 14px;
+color: rgb(191, 193, 200);
+}
+.bg-inherit{
+    background-color: #323544;
+}
+.desc p{
+    color:#ffffff95 ;
+}
+.cleary{
+    color: rgb(0, 154, 216);
+font-family: roboto;
+font-weight: 300;
+font-size: 14px;
+}
+.clear{
+    color: #009AD8;
+    font-family: roboto;
+font-weight: 300;
+font-size: 14px;
+}
+.next-day{
+    background-color: #262936;
+}
+.very-next-day{
+    background-color: #323544;
+}
+.row-paragraph1{
+    background-color: #222530;
+    color: white;
+}
+.footer-bg{
+    background-color: #262936;
+}
+#subscripeBtn{
+    padding: 10px 15px;
+ color: white;
+    background-color: #009AD8;
+    bottom: 24px;
+    right: 4px;
+    font-weight: 400;
+    font-size: 14px;
+    font-family: roboto;
+
+    
+}
+.footer-bg .form-control{
+    background-color: var(--main-bg-color);
+    border-color:var(--main-bg-color) ;
+    color: white;
+
+}
+.last-p{
+    color: rgb(191, 193, 200);
+    font-weight: 300;
+    font-size: 14px;
+    font-family: roboto;
+}
+.footer-bg i{
+    color: #009AD8;
+        background-color: var(--main-bg-color);
+transition: 0.5s;
+}
+.footer-bg i:hover{
+    color: white;
+        background-color: #009AD8;
+
+}
+.not-found-section div{
+    max-width: 400px;
+ border-radius: 10px;
+ box-shadow: 0 0 8px rgba(0, 0, 0, 0.137);
+}
+.not-found-section a{
+color: #02807D;
+text-decoration: underline;
+}
+.not-found-section h2{
+ font-weight: 700;
+    font-size: 22px;
+    font-family: roboto;
+    color: rgb(53, 58, 62);
+}

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>weather</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+  
+</head>
+<body class="main">
+<header id="home">
+    <div class="container ">
+<nav class="navbar navbar-expand-lg  ">
+  <div class="container py-3 ">
+    <div class="d-flex    align-items-center">
+        <img src="images/imgi_1_logo@2x.png" width="70" alt="">
+  <div>
+<a class="navbar-brand ms-4" href="#">Weather</a>
+          <p class="ms-4 ">tagline goes here</p>
+
+    </div>
+    </div>
+  
+  
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <i class="fa-solid fa-bars" ></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto d-flex justify-content-evenly align-items-center mb-2 mb-lg-0  ">
+        <li class="nav-item ">
+          <a class="nav-link px-4 py-1 active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item ">
+          <a class="nav-link px-4 py-1" aria-current="page" href="second.html">News</a>
+        </li>
+        <li class="nav-item ">
+          <a class="nav-link px-4  py-1" aria-current="page" href="second.html">Live cameras</a>
+        </li>
+        <li class="nav-item ">
+          <a class="nav-link px-4 py-1 " aria-current="page" href="second.html">Photos</a>
+        </li>
+        <li class="nav-item ">
+          <a class="nav-link px-4 py-1 " aria-current="page" href="second.html">Contact</a>
+        </li>
+       
+    </div>
+  </div>
+</nav>
+    </div>
+
+</header>
+
+
+<section>
+    <div class="main-img">
+<div class="container " >
+    <div class="row  justify-content-center">
+        <div class="position-relative col-md-10">
+<input id="myInput" type="text" class="form-control rounded-pill py-3  position-relative mt-5" placeholder="Find your location....">
+<button id="myBtn" type="button" class="rounded-pill mt-5 btn  position-absolute">Find</button>
+<div id="myRow" class="row"> 
+ <div class="col-md-4 weather-div g-0 mt-5">
+   <div class="d-flex py-1 justify-content-between row-paragraph px-3 ">
+     <p id="day" class="pt-1 day"></p>
+    <p class="pt-1 day"><span id="firstSpan"></span><span id="secondSpan"></span></p>
+   </div>
+   <div class="bg-inherit px-3">
+    <p id="place" class="text-white place py-3"></p>
+    <h2  class="text-white h2-main py-2"><span id="first-deg"></span><sup>o</sup>C</h2>
+ <img id="first-img" src="" alt="">
+  <p id="first-status" class="clear py-3"></p>
+    <div class="d-flex desc">
+  <i class="fa-solid fa-umbrella-beach ms-2" style="color: #ffffff95;"></i>
+   
+  <p class="ms-2 num">20%</p>
+    <i class="fa-solid fa-wind ms-3 " style="color: #ffffff95;"></i>
+    <p class="ms-2 num">18km/h</p>
+   <i class="fa-regular fa-compass ms-3" style="color: #ffffff95;"></i>
+    <p class="ms-2 num">East</p>
+
+    </div>
+   </div>
+</div>
+<div  class="col-md-4 weather-div g-0 mt-5 next-day">
+   <div class="d-flex justify-content-center py-1 row-paragraph1  ">
+     <p class="day" id="secondDay"></p>
+   </div>
+   <div class="text-center px-3 py-5">
+   <img id="second-img" src="" class="py-2" alt="">
+    <h4  class="text-white secondDay-deg"><span id="secondB-deg"></span><sup>o</sup>C</h4>
+<p  class=" small-deg py-1"><span id="secondS-deg"> </span><sup>o</sup></p>
+<p id="second-status" class="cleary"></p>
+    </div>
+   </div>
+<div  class="col-md-4 weather-div g-0 mt-5 very-next-day">
+   <div class="d-flex justify-content-center py-1 row-paragraph  ">
+     <p class="day" id="thirdDay"></p>
+   </div>
+   <div class="text-center px-3 py-5">
+  <img id="third-img" src="" class="py-2" alt="">
+   <h4  class="text-white secondDay-deg"><span id="thirdB-deg"></span><sup>o</sup>C</h4>
+<p  class=" small-deg py-1"><span id="thirdS-deg"></span><sup>o</sup></p>
+<p id="third-status" class="cleary"></p>
+    </div>
+   </div>
+</div> 
+</div>
+
+
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+<footer class="footer-bg mt-5">
+  <div class="container">
+    <div class="row">
+ <div class="col-md-7  py-md-5 ms-md-5">
+<div class="position-relative">
+<input type="text" class="form-control rounded-pill py-3  my-3 " placeholder="Enter your email to subscribe...">
+<a id="subscripeBtn" href="" type="submit" class="rounded-pill mt-5 btn  position-absolute">Subscribe</a>
+</div>
+<p class=" py-2 last-p">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+    </div>
+    <div class="col-md-4 pt-md-5 ms-5">
+<div class="d-flex my-3 mx-5">
+  <a href=""><i class="fa-brands fa-facebook-f p-3 ms-1 rounded-circle "></i></a>
+<a href="">  <i class="fa-brands fa-twitter p-3 ms-1 rounded-circle"></i></a>
+<a href=""><i class="fa-brands fa-twitch p-3 ms-1 rounded-circle"></i></a>
+<a href=""><i class="fa-brands fa-pinterest p-3 ms-1 rounded-circle"></i></a>
+</div>
+    </div>
+    </div>
+   
+
+  </div>
+
+</footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
